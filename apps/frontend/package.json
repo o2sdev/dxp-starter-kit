@@ -57,7 +57,7 @@
         "@dxp/eslint-config": "*",
         "@dxp/prettier-config": "*",
         "@dxp/typescript-config": "*",
-        "@next/bundle-analyzer": "^15.5.5",
+        "@next/bundle-analyzer": "^15.5.29",
         "@svgr/webpack": "^8.1.0",
         "@trivago/prettier-plugin-sort-imports": "^5.2.2",
         "@turbo/gen": "^2.5.8",
